@@ -6,6 +6,21 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ---
+## [0.13.0] - 2026-12-12
+
+### Other
+
+- bump the front group across 1 directory with 11 updates
+- bump tailwind-variants from 3.3.1 to 4.0.2 in /front
+- bump the front group in /front with 6 updates
+- bump softprops/action-gh-release
+- bump python from 3.14-slim to 3.15-slim
+- bump the front group in /front with 8 updates
+- bump softprops/action-gh-release
+- bump the front group in /front with 8 updates
+- bump alpine from 3.24 to 3.25
+- bump the front group in /front with 7 updates
+
 ## [0.12.0] - 2026-11-02
 
 ### Added
